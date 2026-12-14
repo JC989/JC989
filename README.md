@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Hi, I'm a CS student">
+  <img src="assets/header.svg" alt="Hi, I'm JeanCarlo">
 </p>
 
 <p align="center">
